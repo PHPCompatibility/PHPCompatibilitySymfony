@@ -1,9 +1,14 @@
 # PHPCompatibilitySymfony
 
+<div aria-hidden="true">
+
 [![Latest Stable Version](https://img.shields.io/packagist/v/phpcompatibility/phpcompatibility-symfony?label=stable)][packagist]
 [![Latest Unstable Version](https://img.shields.io/packagist/v/phpcompatibility/phpcompatibility-symfony?include_prereleases&label=pre-release)][packagist]
 [![License](https://img.shields.io/github/license/PHPCompatibility/PHPCompatibilitySymfony?color=00a7a7)](https://github.com/PHPCompatibility/PHPCompatibilitySymfony/blob/master/LICENSE)
 [![Build Status](https://github.com/PHPCompatibility/PHPCompatibilitySymfony/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/PHPCompatibility/PHPCompatibilitySymfony/actions/workflows/ci.yml)
+
+</div>
+
 
 Using PHPCompatibilitySymfony, you can analyse the codebase of a project using any of the [Symfony polyfill libraries], for PHP cross-version compatibility.
 
